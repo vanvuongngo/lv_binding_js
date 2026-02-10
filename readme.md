@@ -1,4 +1,5 @@
-# lvgljs
+# LVGL-js
+
 Write [LVGL](https://github.com/lvgl/lvgl) with JavaScript.
 It uses React's virtual DOM concept to manipulate LVGL UI components, providing a familiar experience to users.
 
@@ -9,6 +10,7 @@ It uses React's virtual DOM concept to manipulate LVGL UI components, providing 
 <img src="./demo/screenshoot/real_device.jpg" style="transform: rotate(270deg)">
 
 ## Table of Contents
+
 - [Features](#features)
 - [Demo](#demo)
 - [Building](#building)
@@ -20,6 +22,7 @@ It uses React's virtual DOM concept to manipulate LVGL UI components, providing 
 - [Thanks](#thanks)
 
 ## Features
+
 - Support all lvgl built-in components
 - Fully suport lvgl flex and grid style
 - Support most lvgl style，just write like html5 css
@@ -27,25 +30,99 @@ It uses React's virtual DOM concept to manipulate LVGL UI components, providing 
 - Fully support lvgl animation
 
 ## Demo
+
 ### Widgets
+
 ![sdl_simulator](./demo/widgets/screenshoot/sdl_simulator.gif)
 
 ### Calculator
+
 ![sdl_simulator](./demo/calculator/screenshoot/sdl_simulator.gif)
 
 ## Building
+
 The following are developer notes on how to build lvgljs.\
 It is recommended that you first work with the simulator and only then try
 to compile for a target device.
 
-### lvgljs
-- [Simulator build notes](./doc/build/build-simulator.md)
+### Prerequisites
+
+1. install a node version manager
+
+- recommended [fnm](https://github.com/Schniz/fnm)
+
+2. install nodejs
+
+```sh
+fnm use
+```
+
+3. install pnpm node package manager
+
+```sh
+npm i -g pnpm
+```
+
+2. libraries
+
+with homebrew
+
+```sh
+brew install cmake sdl2
+```
+
+or
+
+```sh
+sudo apt install cmake libsdl2-dev
+```
+
+### Get Started
+
+1. Init git submodules
+
+```sh
+git submodule sync --recursive && git submodule update --init --recursive
+```
+
+2. install packages
+
+```sh
+pnpm i
+```
+
+3. bundle app
+
+```sh
+npm run bundle
+```
+
+4. setup simulator
+
+```sh
+make simulator
+```
+
+[Simulator build notes](./doc/build/build-simulator.md)
+
+5. make an app
+
+```sh
+make demo [PROJECT=hello_world]
+```
+
+optional argument `PROJECT` for a specific project (default: widgets)
+
+### Device build
+
 - [Device build notes](./doc/build/build-device.md)
 
 ### JS Bundle
+
 - [JS Bundle build notes](./doc/build/js-bundle.md)
 
 ## Components
+
 - [View](./doc/component/View.md)
 - [Image](./doc/component/Image.md)
 - [Button](./doc/component/Button.md)
@@ -63,12 +140,15 @@ to compile for a target device.
 - [Chart](./doc/component/Chart.md)
 
 ## Font
+
 [Buitin-Symbol](./doc/Symbol/symbol.md)
 
 ## Animation
+
 [Animation](./doc/animate/animate.md)
 
 ## Style
+
 - [position-size-layout](./doc/style/position-size-layout.md)
 - [boxing-model](./doc/style/boxing-model.md)
 - [color](./doc/style/color.md)
@@ -86,15 +166,17 @@ to compile for a target device.
 - [transform](./doc/style/transform.md)
 
 ## JSAPI
+
 - [network](./doc/jsapi/network.md)
 - [filesystem](./doc/jsapi/fs.md)
 - [dimension](./doc/jsapi/dimension.md)
 
 ## Thanks
+
 lvgljs depends on following excellent work:
 
 - [lvgl](https://github.com/lvgl/lvgl): Create beautiful UIs for any MCU, MPU and display type
 - [txiki.js](https://github.com/saghul/txiki.js): Tiny JavaScript runtime
-    - [QuickJS](https://github.com/quickjs-ng/quickjs/): JavaScript engine
-    - [libuv](https://github.com/libuv/libuv): platform abstraction layer
-    - [curl](https://github.com/curl/curl): HTTP client
+  - [QuickJS](https://github.com/quickjs-ng/quickjs/): JavaScript engine
+  - [libuv](https://github.com/libuv/libuv): platform abstraction layer
+  - [curl](https://github.com/curl/curl): HTTP client

@@ -1,5 +1,9 @@
 import { StyleProps } from "../../core/style";
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EVENTTYPE_MAP,
   STYLE_TYPE,
@@ -8,7 +12,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeView = bridge.NativeRender.NativeComponents.Checkbox;
 
 export type CheckboxProps = CommonProps & {
@@ -21,7 +25,11 @@ export type CheckboxProps = CommonProps & {
   onChange?: (event: OnChangeEvent) => void;
 };
 
-function setCheckboxProps(comp, newProps: CheckboxProps, oldProps: CheckboxProps) {
+function setCheckboxProps(
+  comp,
+  newProps: CheckboxProps,
+  oldProps: CheckboxProps,
+) {
   const setter = {
     ...CommonComponentApi({ compName: "Checkbox", comp, newProps, oldProps }),
     checked(val) {

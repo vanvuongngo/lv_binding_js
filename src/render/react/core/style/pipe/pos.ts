@@ -1,4 +1,9 @@
-import { PixelOrPercent, ProcessEnum, ProcessPx, ProcessPxOrPercent } from "../util";
+import {
+  PixelOrPercent,
+  ProcessEnum,
+  ProcessPx,
+  ProcessPxOrPercent,
+} from "../util";
 
 const obj = {
   height: ProcessPxOrPercent,

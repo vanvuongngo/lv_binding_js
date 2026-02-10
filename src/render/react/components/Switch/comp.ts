@@ -1,5 +1,9 @@
 import { StyleProps } from "../../core/style";
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EVENTTYPE_MAP,
   STYLE_TYPE,
@@ -8,7 +12,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeComp = bridge.NativeRender.NativeComponents.Switch;
 
 export type SwitchProps = CommonProps & {

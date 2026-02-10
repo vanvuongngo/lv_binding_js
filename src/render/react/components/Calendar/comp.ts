@@ -1,4 +1,8 @@
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EVENTTYPE_MAP,
   handleEvent,
@@ -6,7 +10,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeCalendar = bridge.NativeRender.NativeComponents.Calendar;
 
 export type CalendarProps = CommonProps & {
@@ -16,7 +20,11 @@ export type CalendarProps = CommonProps & {
   onChange?: (event: OnChangeEvent) => void;
 };
 
-function setCalendarProps(comp, newProps: CalendarProps, oldProps: CalendarProps) {
+function setCalendarProps(
+  comp,
+  newProps: CalendarProps,
+  oldProps: CalendarProps,
+) {
   const setter = {
     ...CommonComponentApi({ compName: "Calendar", comp, newProps, oldProps }),
     onChange(fn) {

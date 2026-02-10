@@ -3,7 +3,11 @@ import { ProcessPx } from "../util";
 const keys = ["padding-left", "padding-top", "padding-right", "padding-bottom"];
 
 export type PaddingStyleType = {
-  "padding"?: number | `${number} ${number}` | `${number} ${number} ${number}` | `${number} ${number} ${number} ${number}`;
+  padding?:
+    | number
+    | `${number} ${number}`
+    | `${number} ${number} ${number}`
+    | `${number} ${number} ${number} ${number}`;
   "padding-left"?: number;
   "padding-top"?: number;
   "padding-right"?: number;

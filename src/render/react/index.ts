@@ -8,7 +8,10 @@ import { ChartComp, ChartProps } from "./components/Chart/comp";
 import ChartConfig from "./components/Chart/config";
 import { CheckboxComp, CheckboxProps } from "./components/Checkbox/comp";
 import CheckboxConfig from "./components/Checkbox/config";
-import { DropdownlistComp, DropdownListProps } from "./components/Dropdownlist/comp";
+import {
+  DropdownListProps,
+  DropdownlistComp,
+} from "./components/Dropdownlist/comp";
 import DropdownlistConfig from "./components/Dropdownlist/config";
 import { GIFComp, GIFProps } from "./components/GIF/comp";
 import GIFConfig from "./components/GIF/config";
@@ -22,7 +25,10 @@ import { LineComp, LineProps } from "./components/Line/comp";
 import LineConfig from "./components/Line/config";
 import { MaskComp, MaskProps } from "./components/Mask/comp";
 import MaskConfig from "./components/Mask/config";
-import { ProgressBarComp, ProgressBarProps } from "./components/ProgressBar/comp";
+import {
+  ProgressBarComp,
+  ProgressBarProps,
+} from "./components/ProgressBar/comp";
 import ProgressBarConfig from "./components/ProgressBar/config";
 import { RollerComp, RollerProps } from "./components/Roller/comp";
 import RollerConfig from "./components/Roller/config";
@@ -36,7 +42,7 @@ import { TextComp, TextProps } from "./components/Text/comp";
 // import WindowConfig from "./components/Window/config";
 // import { Window, WindowProps } from "./components/Window/comp";
 import TextConfig from "./components/Text/config";
-import { TextareaComp, TextAreaProps } from "./components/Textarea/comp";
+import { TextAreaProps, TextareaComp } from "./components/Textarea/comp";
 import TextareaConfig from "./components/Textarea/config";
 import { ViewComp, ViewProps } from "./components/View/comp";
 import ViewConfig from "./components/View/config";
@@ -46,23 +52,50 @@ import { Renderer } from "./core/renderer";
 export const View = registerComponent<ViewProps, ViewComp>(new ViewConfig());
 // export const Window = registerComponent<WindowProps, Window>(new WindowConfig());
 export const Text = registerComponent<TextProps, TextComp>(new TextConfig());
-export const Image = registerComponent<ImageProps, ImageComp>(new ImageConfig());
-export const Button = registerComponent<ButtonProps, ButtonComp>(new ButtonConfig());
-export const Slider = registerComponent<SliderProps, SliderComp>(new SliderConfig());
+export const Image = registerComponent<ImageProps, ImageComp>(
+  new ImageConfig(),
+);
+export const Button = registerComponent<ButtonProps, ButtonComp>(
+  new ButtonConfig(),
+);
+export const Slider = registerComponent<SliderProps, SliderComp>(
+  new SliderConfig(),
+);
 export const Arc = registerComponent<ArcProps, ArcComp>(new ArcConfig());
-export const Switch = registerComponent<SwitchProps, SwitchComp>(new SwitchConfig());
-export const Textarea = registerComponent<TextAreaProps, TextareaComp>(new TextareaConfig());
-export const Input = registerComponent<InputProps, InputComp>(new InputConfig());
-export const Keyboard = registerComponent<KeyboardProps, KeyboardComp>(new KeyboardConfig());
-export const Checkbox = registerComponent<CheckboxProps, CheckboxComp>(new CheckboxConfig());
-export const Dropdownlist = registerComponent<DropdownListProps, DropdownlistComp>(new DropdownlistConfig());
-export const ProgressBar = registerComponent<ProgressBarProps, ProgressBarComp>(new ProgressBarConfig());
-export const Roller = registerComponent<RollerProps, RollerComp>(new RollerConfig());
+export const Switch = registerComponent<SwitchProps, SwitchComp>(
+  new SwitchConfig(),
+);
+export const Textarea = registerComponent<TextAreaProps, TextareaComp>(
+  new TextareaConfig(),
+);
+export const Input = registerComponent<InputProps, InputComp>(
+  new InputConfig(),
+);
+export const Keyboard = registerComponent<KeyboardProps, KeyboardComp>(
+  new KeyboardConfig(),
+);
+export const Checkbox = registerComponent<CheckboxProps, CheckboxComp>(
+  new CheckboxConfig(),
+);
+export const Dropdownlist = registerComponent<
+  DropdownListProps,
+  DropdownlistComp
+>(new DropdownlistConfig());
+export const ProgressBar = registerComponent<ProgressBarProps, ProgressBarComp>(
+  new ProgressBarConfig(),
+);
+export const Roller = registerComponent<RollerProps, RollerComp>(
+  new RollerConfig(),
+);
 export const Line = registerComponent<LineProps, LineComp>(new LineConfig());
-export const Calendar = registerComponent<CalendarProps, CalendarComp>(new CalendarConfig());
+export const Calendar = registerComponent<CalendarProps, CalendarComp>(
+  new CalendarConfig(),
+);
 export const GIF = registerComponent<GIFProps, GIFComp>(new GIFConfig());
 export const Tabs = registerComponent<TabsProps, TabsComp>(new TabsConfig());
-export const Chart = registerComponent<ChartProps, ChartComp>(new ChartConfig());
+export const Chart = registerComponent<ChartProps, ChartComp>(
+  new ChartConfig(),
+);
 export const Mask = registerComponent<MaskProps, MaskComp>(new MaskConfig());
 
 export {

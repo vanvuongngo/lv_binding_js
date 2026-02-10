@@ -1,11 +1,14 @@
+import * as React from "react";
 import { HostConfig } from "react-reconciler";
 
 export { handleEvent } from "../core/event";
 export { unRegistEvent, EVENTTYPE_MAP } from "../core/event";
 export { setStyle } from "../core/style";
-import * as React from 'react';
 
-const components = new Map<LvgljsComponentConfig<any, any>['tagName'], LvgljsComponentConfig<any, any>>();
+const components = new Map<
+  LvgljsComponentConfig<any, any>["tagName"],
+  LvgljsComponentConfig<any, any>
+>();
 
 export const getComponentByTagName = (tagName) => {
   const config = components.get(tagName);
@@ -16,7 +19,8 @@ export const getComponentByTagName = (tagName) => {
 };
 
 export function registerComponent<Props, Comp>(
-  config: LvgljsComponentConfig<Props, Comp>): React.ComponentType<Props> | string {
+  config: LvgljsComponentConfig<Props, Comp>,
+): React.ComponentType<Props> | string {
   if (components.has(config.tagName)) {
     throw `A component with tagName: ${config.tagName} already exists. This base component will be ignored`;
   }
@@ -24,7 +28,9 @@ export function registerComponent<Props, Comp>(
   return config.tagName;
 }
 
-export function registerComponents<Props, Comp>(configs: LvgljsComponentConfig<Props, Comp>[]) {
+export function registerComponents<Props, Comp>(
+  configs: LvgljsComponentConfig<Props, Comp>[],
+) {
   configs.forEach((config) => {
     if (components.has(config.tagName)) {
       throw `A component with tagName: ${config.tagName} already exists. This base component will be ignored`;
@@ -101,7 +107,20 @@ export const EDropdownListArrowDirection = {
 export const styleGetterProp = ["height", "width", "left", "top"];
 
 export type LvgljsComponentConfig<ComponentProps, ComponentInstance> = Pick<
-  HostConfig<any, ComponentProps, any, ComponentInstance, any, any, any, any, any, any, any, any>,
+  HostConfig<
+    any,
+    ComponentProps,
+    any,
+    ComponentInstance,
+    any,
+    any,
+    any,
+    any,
+    any,
+    any,
+    any,
+    any
+  >,
   | "shouldSetTextContent"
   | "createInstance"
   | "commitMount"

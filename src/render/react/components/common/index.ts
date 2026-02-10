@@ -1,4 +1,4 @@
-import * as React from "react";
+import { StyleProps } from "../../core/style";
 import {
   EAlignType,
   EVENTTYPE_MAP,
@@ -7,18 +7,18 @@ import {
   setStyle,
   styleGetterProp,
 } from "../config";
-import { StyleProps } from "../../core/style";
+import * as React from "react";
 
 export type CommonProps = {
   style?: StyleProps;
   /** Align takes priority over  */
   align?: {
-    type?: typeof EAlignType[keyof typeof EAlignType];
+    type?: (typeof EAlignType)[keyof typeof EAlignType];
     /** Defines the x,y position */
     pos?: [number, number];
   };
   alignTo?: {
-    type?: typeof EAlignType[keyof typeof EAlignType];
+    type?: (typeof EAlignType)[keyof typeof EAlignType];
     /** Defines the x,y position */
     pos?: [number, number];
     /** Pass the component instance by React ref */
@@ -32,51 +32,56 @@ export type CommonProps = {
   children?: React.ReactNode;
   onClick?: (event: OnClickEvent) => void;
   onPressed?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onLongPressed?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onLongPressRepeat?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onPressLost?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onReleased?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
 };
 
 export type OnChangeEvent = {
-  target: any,
-  currentTarget: any,
-  stopPropogation: () => void,
-  value: number,
-}
+  target: any;
+  currentTarget: any;
+  stopPropogation: () => void;
+  value: number;
+};
 
 export type OnClickEvent = {
-  target: any,
-  currentTarget: any,
-  stopPropogation: () => void,
-}
+  target: any;
+  currentTarget: any;
+  stopPropogation: () => void;
+};
 
 export const CommonComponentApi = function ({
   compName,
   comp,
   newProps,
   oldProps,
-}: {compName: any, comp: any, newProps: CommonProps, oldProps: CommonProps}) {
+}: {
+  compName: any;
+  comp: any;
+  newProps: CommonProps;
+  oldProps: CommonProps;
+}) {
   return {
     style(styleSheet) {
       setStyle({

@@ -1,5 +1,9 @@
 import { StyleProps } from "../../core/style";
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EVENTTYPE_MAP,
   handleEvent,
@@ -7,7 +11,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeView = bridge.NativeRender.NativeComponents.Textarea;
 
 export type TextAreaProps = CommonProps & {
@@ -17,16 +21,20 @@ export type TextAreaProps = CommonProps & {
   onFocusStyle: StyleProps;
   onChange?: (event: OnChangeEvent) => void;
   onFocus?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   value: string;
   /** Virtual keyboard will auto raise up when focus on Input component */
   autoKeyBoard: boolean;
 };
 
-function setTextareaProps(comp, newProps: TextAreaProps, oldProps: TextAreaProps) {
+function setTextareaProps(
+  comp,
+  newProps: TextAreaProps,
+  oldProps: TextAreaProps,
+) {
   const setter = {
     ...CommonComponentApi({ compName: "Textarea", comp, newProps, oldProps }),
     placeholder(str) {

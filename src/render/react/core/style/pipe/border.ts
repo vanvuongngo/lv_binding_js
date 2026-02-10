@@ -25,8 +25,19 @@ export type BorderStyleType = {
   "border-radius"?: number;
   "border-width"?: number;
   "border-color"?: ColorType;
-  "border-side"?: "left" | "right" | "full" | "top" | "bottom" | "top-right" | "top-bottom" | "top-left" | "right-bottom" | "right-left" | "bottom-left";
-}
+  "border-side"?:
+    | "left"
+    | "right"
+    | "full"
+    | "top"
+    | "bottom"
+    | "top-right"
+    | "top-bottom"
+    | "top-left"
+    | "right-bottom"
+    | "right-left"
+    | "bottom-left";
+};
 
 export function BorderStyle(style: BorderStyleType, result, compName) {
   keys.forEach((key) => {

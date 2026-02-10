@@ -8,7 +8,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeRoller = bridge.NativeRender.NativeComponents.Roller;
 
 export type RollerProps = CommonProps & {

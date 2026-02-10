@@ -37,11 +37,25 @@ const gridAlignItemsObj = {
 };
 
 export type GridStyleType = {
-  "display"?: "grid";
+  display?: "grid";
   "grid-template-columns"?: string;
   "grid-template-rows"?: string;
-  "justify-content"?: "start" | "end" | "center" | "space-evenly" | "space-around" | "space-between" | "stretch";
-  "align-items"?: "start" | "end" | "center" | "space-evenly" | "space-around" | "space-between" | "stretch";
+  "justify-content"?:
+    | "start"
+    | "end"
+    | "center"
+    | "space-evenly"
+    | "space-around"
+    | "space-between"
+    | "stretch";
+  "align-items"?:
+    | "start"
+    | "end"
+    | "center"
+    | "space-evenly"
+    | "space-around"
+    | "space-between"
+    | "stretch";
   "grid-child"?: boolean;
   "justify-self"?: "start" | "end" | "center" | "stretch";
   "align-self"?: "start" | "end" | "center" | "stretch";

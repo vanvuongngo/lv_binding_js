@@ -7,7 +7,7 @@ import {
 } from "../config";
 import CanvasContext from "./context";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeButton = bridge.NativeRender.NativeComponents.Button;
 
 export type CanvasProps = CommonProps & {

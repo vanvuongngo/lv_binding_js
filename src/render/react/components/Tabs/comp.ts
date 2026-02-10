@@ -7,7 +7,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeTabs = bridge.NativeRender.NativeComponents.TabView;
 
 export type TabsProps = CommonProps & {

@@ -1,5 +1,10 @@
 import { ColorType } from "../color";
-import { PixelOrPercent, ProcessColor, ProcessPx, ProcessPxOrPercent } from "../util";
+import {
+  PixelOrPercent,
+  ProcessColor,
+  ProcessPx,
+  ProcessPxOrPercent,
+} from "../util";
 
 const obj = {
   "outline-width": ProcessPx,

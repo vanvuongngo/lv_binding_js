@@ -21,12 +21,29 @@ const flexAlignObj = {
 type IntegerGreaterThanOne = number;
 
 export type FlexStyleType = {
-  "display"?: "flex";
+  display?: "flex";
   "flex-direction"?: "row" | "column";
   "flex-wrap"?: "wrap" | "nowrap" | "reverse";
-  "justify-content"?: "flex-start" | "flex-end" | "center" | "space-evenly" | "space-around" | "space-between";
-  "align-items"?: "flex-start" | "flex-end" | "center" | "space-evenly" | "space-around" | "space-between";
-  "align-content"?: "flex-end" | "center" | "space-evenly" | "space-around" | "space-between";
+  "justify-content"?:
+    | "flex-start"
+    | "flex-end"
+    | "center"
+    | "space-evenly"
+    | "space-around"
+    | "space-between";
+  "align-items"?:
+    | "flex-start"
+    | "flex-end"
+    | "center"
+    | "space-evenly"
+    | "space-around"
+    | "space-between";
+  "align-content"?:
+    | "flex-end"
+    | "center"
+    | "space-evenly"
+    | "space-around"
+    | "space-between";
   "flex-grow"?: IntegerGreaterThanOne;
 };
 

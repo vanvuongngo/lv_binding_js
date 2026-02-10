@@ -1,20 +1,34 @@
-import { HostConfig } from "react-reconciler";
-import { ArcComp, ArcProps } from "./comp";
 import { LvgljsComponentConfig } from "../config";
+import { ArcComp, ArcProps } from "./comp";
+import { HostConfig } from "react-reconciler";
 
-export default class ArcConfig implements LvgljsComponentConfig<ArcProps, ArcComp> {
+export default class ArcConfig
+  implements LvgljsComponentConfig<ArcProps, ArcComp>
+{
   tagName = "Arc";
   native = null;
   shouldSetTextContent() {
     return false;
   }
-  createInstance(newProps: ArcProps, rootInstance, context, workInProgress, uid) {
+  createInstance(
+    newProps: ArcProps,
+    rootInstance,
+    context,
+    workInProgress,
+    uid,
+  ) {
     const instance = new ArcComp({ uid });
     instance.setProps(newProps, {});
     return instance;
   }
   commitMount(instance, newProps: ArcProps, internalInstanceHandle) {}
-  commitUpdate(instance, updatePayload, oldProps: ArcProps, newProps: ArcProps, finishedWork) {
+  commitUpdate(
+    instance,
+    updatePayload,
+    oldProps: ArcProps,
+    newProps: ArcProps,
+    finishedWork,
+  ) {
     instance.setProps(newProps, oldProps);
   }
   setProps(newProps: ArcProps, oldProps: ArcProps) {}

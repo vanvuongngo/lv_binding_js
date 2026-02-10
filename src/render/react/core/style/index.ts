@@ -82,7 +82,7 @@ export function setStyle({
   styleSheet: StyleProps;
   compName: string;
   styleType: number;
-  oldStyleSheet: StyleProps| null;
+  oldStyleSheet: StyleProps | null;
   isInit?: boolean;
   defaultStyle?: any;
 }) {
@@ -102,20 +102,19 @@ export function setStyle({
   PostProcessStyle({ comp, styleSheet, styleType });
 }
 
-type StyleType = 
-& ArcStyleType
-& BackgroundStyleType
-& BorderStyleType
-& (DisplayStyleType | FlexStyleType | GridStyleType)
-& LineStyleType
-& MiscStyleType
-& OpacityStyleProp
-& OutlineStyleType
-& PaddingStyleType
-& PosStyleType
-& ScrollStyleType
-& ShadowStyleType
-& TextStyleType
-& TransStyleType;
+type StyleType = ArcStyleType &
+  BackgroundStyleType &
+  BorderStyleType &
+  (DisplayStyleType | FlexStyleType | GridStyleType) &
+  LineStyleType &
+  MiscStyleType &
+  OpacityStyleProp &
+  OutlineStyleType &
+  PaddingStyleType &
+  PosStyleType &
+  ScrollStyleType &
+  ShadowStyleType &
+  TextStyleType &
+  TransStyleType;
 
-export type StyleProps =  StyleType | StyleType[];
+export type StyleProps = StyleType | StyleType[];

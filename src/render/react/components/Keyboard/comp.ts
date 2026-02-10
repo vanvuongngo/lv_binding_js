@@ -1,3 +1,4 @@
+import { InputComp } from "../Input/comp";
 import { CommonComponentApi, CommonProps } from "../common/index";
 import {
   EVENTTYPE_MAP,
@@ -5,9 +6,8 @@ import {
   setStyle,
   styleGetterProp,
 } from "../config";
-import { InputComp } from "../Input/comp";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeView = bridge.NativeRender.NativeComponents.Keyboard;
 
 const modes = {
@@ -23,14 +23,18 @@ export type KeyboardProps = CommonProps & {
    * - upper, Display upper case letters
    * - special, Display special characters
    * - number, Display numbers, +/- sign, and decimal dot
-  */
+   */
   mode: typeof modes;
   textarea: InputComp;
   onClose?: () => void;
   onOk?: () => void;
 };
 
-function setKeyboardProps(comp, newProps: KeyboardProps, oldProps: KeyboardProps) {
+function setKeyboardProps(
+  comp,
+  newProps: KeyboardProps,
+  oldProps: KeyboardProps,
+) {
   const setter = {
     ...CommonComponentApi({ compName: "Keyboard", comp, newProps, oldProps }),
     mode(mode) {

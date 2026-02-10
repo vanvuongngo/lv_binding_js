@@ -1,5 +1,9 @@
 import { StyleProps } from "../../core/style";
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EVENTTYPE_MAP,
   handleEvent,
@@ -7,7 +11,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeView = bridge.NativeRender.NativeComponents.Textarea;
 
 export type InputProps = CommonProps & {
@@ -18,14 +22,14 @@ export type InputProps = CommonProps & {
   maxlength: number;
   onChange?: (event: OnChangeEvent) => void;
   onFocus?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onBlur?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onFocusStyle: StyleProps;
   value: string;

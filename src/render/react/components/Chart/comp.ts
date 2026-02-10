@@ -9,7 +9,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeChart = bridge.NativeRender.NativeComponents.Chart;
 
 const chartType = {

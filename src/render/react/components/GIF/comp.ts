@@ -8,7 +8,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeGIF = bridge.NativeRender.NativeComponents.GIF;
 
 async function getGIFBinary(url) {
@@ -23,7 +23,7 @@ async function getGIFBinary(url) {
 
 export type GIFProps = CommonProps & {
   src: string;
-}
+};
 
 function setGIFProps(comp, newProps: GIFProps, oldProps: GIFProps) {
   const setter = {

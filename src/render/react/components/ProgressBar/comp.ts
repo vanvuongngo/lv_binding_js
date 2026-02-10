@@ -2,7 +2,7 @@ import { StyleProps } from "../../core/style";
 import { CommonComponentApi, CommonProps } from "../common/index";
 import { STYLE_TYPE, handleEvent, setStyle, styleGetterProp } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeProgressBar = bridge.NativeRender.NativeComponents.ProgressBar;
 
 export type ProgressBarProps = CommonProps & {
@@ -13,7 +13,11 @@ export type ProgressBarProps = CommonProps & {
   indicatorStyle?: StyleProps;
 };
 
-function setProgressBarProps(comp, newProps: ProgressBarProps, oldProps: ProgressBarProps) {
+function setProgressBarProps(
+  comp,
+  newProps: ProgressBarProps,
+  oldProps: ProgressBarProps,
+) {
   const setter = {
     ...CommonComponentApi({
       compName: "ProgressBar",

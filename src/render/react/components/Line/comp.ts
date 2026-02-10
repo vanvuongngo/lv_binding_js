@@ -6,7 +6,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeLine = bridge.NativeRender.NativeComponents.Line;
 
 export type LineProps = CommonProps & {

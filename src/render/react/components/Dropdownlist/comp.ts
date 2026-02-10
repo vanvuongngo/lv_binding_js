@@ -1,4 +1,8 @@
-import { CommonComponentApi, CommonProps, OnChangeEvent } from "../common/index";
+import {
+  CommonComponentApi,
+  CommonProps,
+  OnChangeEvent,
+} from "../common/index";
 import {
   EDropdownListArrowDirection,
   EDropdownlistDirection,
@@ -9,21 +13,25 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeDropdownlist = bridge.NativeRender.NativeComponents.Dropdownlist;
 
 export type DropdownListProps = CommonProps & {
   items: string[];
-  arrow: typeof EDropdownListArrowDirection[keyof typeof EDropdownListArrowDirection];
+  arrow: (typeof EDropdownListArrowDirection)[keyof typeof EDropdownListArrowDirection];
   selectIndex: number;
   /** If the text is null the selected option is displayed on the items */
   text?: string;
-  direction: typeof EDropdownlistDirection[keyof typeof EDropdownlistDirection];
+  direction: (typeof EDropdownlistDirection)[keyof typeof EDropdownlistDirection];
   highlightSelect: boolean;
   onChange?: (event: OnChangeEvent) => void;
 };
 
-function setListProps(comp, newProps: DropdownListProps, oldProps: DropdownListProps) {
+function setListProps(
+  comp,
+  newProps: DropdownListProps,
+  oldProps: DropdownListProps,
+) {
   const setter = {
     ...CommonComponentApi({
       compName: "Dropdownlist",

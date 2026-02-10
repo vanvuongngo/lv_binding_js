@@ -40,7 +40,7 @@ export type TextStyleType = {
   "text-align"?: "auto" | "left" | "center" | "right";
   "text-decoration"?: "none" | "underline" | "strikethrough";
   "font-size"?: number | string;
-}
+};
 
 export function TextStyle(style: TextStyleType, result, compName) {
   keys.forEach((key) => {

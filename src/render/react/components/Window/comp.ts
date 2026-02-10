@@ -6,7 +6,7 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeComp = bridge.NativeRender.NativeComponents.Window;
 
 export type WindowProps = CommonProps & {

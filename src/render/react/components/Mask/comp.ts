@@ -8,26 +8,26 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeMask = bridge.NativeRender.NativeComponents.Mask;
 
 export type MaskProps = CommonProps & {
   onPressedStyle?: StyleProps;
   onClick?: (event: OnClickEvent) => void;
   onPressed?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onLongPressed?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
   onLongPressRepeat?: (event: {
-    target: any,
-    currentTarget: any,
-    stopPropogation: () => void,
+    target: any;
+    currentTarget: any;
+    stopPropogation: () => void;
   }) => void;
 };
 

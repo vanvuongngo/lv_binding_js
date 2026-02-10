@@ -7,9 +7,9 @@ import {
   setStyle,
   styleGetterProp,
 } from "../config";
-import path from 'tjs:path';
+import path from "tjs:path";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeImage = bridge.NativeRender.NativeComponents.Image;
 
 async function getImageBinary(url) {
@@ -43,7 +43,8 @@ function setImageProps(comp, newProps: ImageProps, oldProps: ImageProps) {
           if (!path.isAbsolute(url)) {
             url = path.resolve(url);
           }
-          tjs.readFile(url, { encoding: "binary" })
+          tjs
+            .readFile(url, { encoding: "binary" })
             .then((data) => {
               comp.setImageBinary(data.buffer);
             })

@@ -7,10 +7,10 @@ import {
   styleGetterProp,
 } from "../config";
 
-const bridge = globalThis[Symbol.for('lvgljs')];
+const bridge = globalThis[Symbol.for("lvgljs")];
 const NativeView = bridge.NativeRender.NativeComponents.View;
 
-export type ViewProps = CommonProps
+export type ViewProps = CommonProps;
 
 function setViewProps(comp, newProps: ViewProps, oldProps: ViewProps) {
   const setter = {

@@ -105,17 +105,24 @@ make simulator
 
 [Simulator build notes](./doc/build/build-simulator.md)
 
-5. make an app
+5. start an app with reload on code change
 
 ```sh
-make demo [PROJECT=hello_world]
+pnpm dev [./demo/widgets/index.js]
 ```
 
-optional argument `PROJECT` for a specific project (default: widgets)
+optional select a project (default: widgets)
 
 ### Device build
 
-- [Device build notes](./doc/build/build-device.md)
+- with Visual Studio Code: use pioarduino - Upload
+- with pioarduino CLI:
+
+```
+~/.platformio/penv/bin/pio run -t upload
+```
+
+- for [Embedded Linux Device](./doc/build/build-device.md) build notes
 
 ### JS Bundle
 
@@ -170,6 +177,11 @@ optional argument `PROJECT` for a specific project (default: widgets)
 - [network](./doc/jsapi/network.md)
 - [filesystem](./doc/jsapi/fs.md)
 - [dimension](./doc/jsapi/dimension.md)
+
+## espresssif IDF versions
+
+- [arduino-esp32 and idf](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
+- [esp32_p4_function_ev_board](https://components.espressif.com/components/espressif/esp32_p4_function_ev_board/)
 
 ## Thanks
 

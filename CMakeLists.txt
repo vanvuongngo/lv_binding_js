@@ -1,5 +1,11 @@
 cmake_minimum_required(VERSION 3.16)
 
+if(DEFINED ENV{IDF_PATH})
+    # PlatformIO (Arduino + ESP-IDF) should use ESP-IDF's project model.
+    include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+    project(lvgljs_pio_esp32p4)
+else()
+
 project(lvgljs LANGUAGES C CXX)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
@@ -118,4 +124,6 @@ if(${CMAKE_BUILD_TYPE} MATCHES Simulator)
     find_package(SDL2 REQUIRED)
     target_include_directories(lv_drivers PUBLIC ${SDL2_INCLUDE_DIRS})
     target_link_libraries(lvgljs PUBLIC ${SDL2_LIBRARIES})
+endif()
+
 endif()
